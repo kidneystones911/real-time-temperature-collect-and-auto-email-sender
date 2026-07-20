@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../wsa"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Web development"
+	}
+}
